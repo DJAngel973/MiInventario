@@ -79,6 +79,8 @@ Esta es una **separación práctica de responsabilidades**, no una implementaci�
 
 ### Flujo de componentes
 
+![Diagrama de arquitectura modular y persistencia](docs/arquitectura-modular-persistencia.drawio.png)
+
 ```mermaid
 flowchart LR
     Android["Android<br/>androidApp"] --> Shared["Código compartido<br/>shared/src/commonMain"]
